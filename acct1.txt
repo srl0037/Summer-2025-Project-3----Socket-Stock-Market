@@ -1,0 +1,5 @@
+3115.22
+ADM,ADM,60.32,10
+APD,Air Products & Chemicals,291.67,10
+AVY,Avery Dennison,210.35,5
+AZO,Autozone,1564.53,1

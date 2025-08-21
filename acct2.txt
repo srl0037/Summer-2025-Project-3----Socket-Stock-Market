@@ -1,0 +1,5 @@
+7941.31
+AVB,AvalonBay Communities,220.83,10
+AVY,Avery Dennison,210.35,5
+AZO,Autozone,1564.53,5
+LNT,Alliant Energy,56.76,5
